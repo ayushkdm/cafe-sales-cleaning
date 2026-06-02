@@ -1,4 +1,4 @@
-# ☕ Cafe Sales Data Cleaning Project
+# Cafe Sales Data Cleaning Project
 
 A goal-oriented data cleaning applied to a real-world like cafe sales dataset containing **10,000 rows**. This project prepares raw, messy transactional data for **sales analysis** while also serving as a general-purpose cleaning reference for similar datasets.
 
@@ -8,7 +8,7 @@ A goal-oriented data cleaning applied to a real-world like cafe sales dataset co
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Raw sales data is often riddled with missing values, wrong data types, corrupt entries, and unordered records. This project tackles all of these issues on a cafe sales dataset — transforming it into a clean, structured, analysis-ready format. The cleaned output is exported as an `.xlsx` file, ready to be plugged directly into any sales analysis or visualization workflow.
 
@@ -35,7 +35,7 @@ cafe-sales-cleaning/
 
 ---
 
-## 🧹 Cleaning Steps Performed
+## Cleaning Steps Performed
 
 | Step | Description |
 |------|-------------|
@@ -47,7 +47,7 @@ cafe-sales-cleaning/
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 - **Domain:** Cafe / Retail Sales
 - **Raw Size:** 10,000 rows, 8 columns
@@ -58,7 +58,7 @@ cafe-sales-cleaning/
 
 ---
 
-## 🎯 Cleaning Goals
+## Cleaning Goals
 
 This dataset was cleaned with two purposes in mind:
 
@@ -67,7 +67,7 @@ This dataset was cleaned with two purposes in mind:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Library | Purpose |
 |---------|---------|
@@ -78,7 +78,7 @@ This dataset was cleaned with two purposes in mind:
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the repository
 ```bash
@@ -98,7 +98,7 @@ jupyter notebook notebook/cafe-sales-cleaning.ipynb
 
 ---
 
-## 💡 Key Takeaways
+## Key Takeaways
 
 - Real-world transactional data contains not just nulls but corrupt placeholder values like `"ERROR"` and `"UNKNOWN"` that require logic-based treatment
 - Chronological sorting is a critical but often overlooked step for time-series sales data
